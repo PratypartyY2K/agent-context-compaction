@@ -20,6 +20,7 @@ keywords:
   - evidence preservation
   - prefix caching
 license: Apache-2.0
-version: 1.0.0
+version: 1.0.1
 repository-code: "https://github.com/PratypartyY2K/agent-context-compaction"
 url: "https://github.com/PratypartyY2K/agent-context-compaction"
+date-released: '2026-12-22'

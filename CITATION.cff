@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Kumar
     given-names: Pratyush
-  - name: "Pranav AM"
+  - family-names: Menon
+    given-names: Pranav
 abstract: >
   A research implementation and evaluation of synchronous
   and asynchronous context compaction for long-horizon,

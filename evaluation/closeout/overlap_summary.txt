@@ -1,0 +1,31 @@
+Inputs: 7508 SLM chars; 7508 main chars
+This is a FIXED-COMPUTE timing microbenchmark, not a faithful agent replay.
+Warmup 1/1: serial requests
+Trial 1/3: sync
+  wall_ms= 10603.78  checkpoint_wait_ms= 0.0  http_overlap_ms= 0.0
+Trial 1/3: async
+  wall_ms= 9249.17  checkpoint_wait_ms= 0.0  http_overlap_ms= 4862.29
+Trial 2/3: async
+  wall_ms= 9274.29  checkpoint_wait_ms= 0.0  http_overlap_ms= 4721.11
+Trial 2/3: sync
+  wall_ms= 10513.88  checkpoint_wait_ms= 0.0  http_overlap_ms= 0.0
+Trial 3/3: sync
+  wall_ms= 10519.01  checkpoint_wait_ms= 0.0  http_overlap_ms= 0.0
+Trial 3/3: async
+  wall_ms= 9367.48  checkpoint_wait_ms= 0.0  http_overlap_ms= 4857.25
+
+=== SUMMARY (paired trials, identical prompts) ===
+sync  wall_ms                            mean= 10545.56 ms
+sync  main_latency_ms                    mean=  7397.64 ms
+sync  slm_latency_ms                     mean=  3147.30 ms
+sync  agent_compaction_block_ms          mean=  3147.30 ms
+sync  main_to_slm_checkpoint_wait_ms     mean=     0.00 ms
+sync  http_request_overlap_ms            mean=     0.00 ms
+async wall_ms                            mean=  9296.98 ms
+async main_latency_ms                    mean=  9296.38 ms
+async slm_latency_ms                     mean=  4813.72 ms
+async agent_compaction_block_ms          mean=     0.00 ms
+async main_to_slm_checkpoint_wait_ms     mean=     0.00 ms
+async http_request_overlap_ms            mean=  4813.55 ms
+
+CSV: overlap_trials.csv

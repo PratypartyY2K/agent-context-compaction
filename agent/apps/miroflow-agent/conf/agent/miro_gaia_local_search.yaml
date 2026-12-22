@@ -1,0 +1,12 @@
+main_agent:
+  tools:
+    - tool-python
+    - tool-google-search
+    - task_planner
+
+  max_turns: 20
+
+sub_agents: {}
+
+keep_tool_result: -1
+context_compress_limit: 0

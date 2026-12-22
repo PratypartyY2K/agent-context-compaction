@@ -1,0 +1,32 @@
+Context Compaction for Tool-Using LLM Agents
+
+This repository contains research extensions developed
+as part of the CSE 597 course project by Pratyush Kumar
+and Pranav AM.
+
+Upstream acknowledgments
+------------------------
+
+MiroFlow / MiroThinker
+Copyright (c) 2025 MiroMind
+
+GAIATrace
+Copyright 2026 The GAIATrace authors
+
+This implementation builds upon the MiroFlow component
+distributed with the Agent-AE research artifact.
+
+Upstream repository:
+https://github.com/psu-paws/Agent-AE
+
+Artifact tag: 1.0
+Reference revision: 46911b6
+Component: GAIATrace/mirothinker/agent
+
+The inherited software is licensed under the Apache
+License, Version 2.0.
+
+Original copyright notices are retained where present.
+Modified inherited files carry modification notices.
+See docs/UPSTREAM_MODIFICATIONS.md for the initial
+inventory of modified upstream files.

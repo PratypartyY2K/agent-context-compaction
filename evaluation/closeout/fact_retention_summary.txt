@@ -1,0 +1,23 @@
+Case 1/20
+Case 2/20
+Case 3/20
+Case 4/20
+Case 5/20
+Case 6/20
+Case 7/20
+Case 8/20
+Case 9/20
+Case 10/20
+Case 11/20
+Case 12/20
+Case 13/20
+Case 14/20
+Case 15/20
+Case 16/20
+Case 17/20
+Case 18/20
+Case 19/20
+Case 20/20
+Exact fact retention: 100/100 = 100.0%
+Complete cases: 20/20
+JSON: fact_retention.json

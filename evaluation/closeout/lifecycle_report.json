@@ -1,0 +1,290 @@
+{
+  "root": "<RESEARCH_ROOT>/context_traces/final-eval-budget10",
+  "event_counts": {
+    "async": {
+      "slm_launch": 54,
+      "slm_committed": 46,
+      "slm_failed": 3,
+      "slm_launch_skipped": 3
+    },
+    "sync": {
+      "slm_launch": 72,
+      "slm_committed": 69,
+      "slm_failed": 3
+    }
+  },
+  "lifecycle_status": {
+    "async": {
+      "committed": 46,
+      "unmatched_open": 5,
+      "failed": 3,
+      "skipped_not_launched": 3
+    },
+    "sync": {
+      "committed": 69,
+      "failed": 3
+    }
+  },
+  "open_launches": [
+    {
+      "mode": "async",
+      "run_id": "task_013",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/16d825ff-1623-4176-a5b5-42e0f5c2b0ac_attempt-1_format-retry-0-task_028/compaction_events.jsonl",
+      "line": 19,
+      "snapshot_version": "19",
+      "after_turn": 10,
+      "timestamp": 1795748166.703396,
+      "snapshot_tokens": 4890
+    },
+    {
+      "mode": "async",
+      "run_id": "task_005",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/305ac316-eef6-4446-960a-92d80d542f82_attempt-1_format-retry-0-task_018/compaction_events.jsonl",
+      "line": 17,
+      "snapshot_version": "17",
+      "after_turn": 10,
+      "timestamp": 1795749415.7856424,
+      "snapshot_tokens": 4967
+    },
+    {
+      "mode": "async",
+      "run_id": "task_025",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/72c06643-a2fa-4186-aa5c-9ec33ae9b445_attempt-1_format-retry-0-task_023/compaction_events.jsonl",
+      "line": 11,
+      "snapshot_version": "15",
+      "after_turn": 10,
+      "timestamp": 1795747733.3685007,
+      "snapshot_tokens": 4969
+    },
+    {
+      "mode": "async",
+      "run_id": "task_012",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/72e110e7-464c-453c-a309-90a95aed6538_attempt-1_format-retry-0-task_022/compaction_events.jsonl",
+      "line": 17,
+      "snapshot_version": "18",
+      "after_turn": 10,
+      "timestamp": 1795747232.0696805,
+      "snapshot_tokens": 4875
+    },
+    {
+      "mode": "async",
+      "run_id": "task_006",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/ad37a656-079a-49f9-a493-7b739c9167d1_attempt-1_format-retry-0-task_008/compaction_events.jsonl",
+      "line": 13,
+      "snapshot_version": "16",
+      "after_turn": 10,
+      "timestamp": 1795749118.2824173,
+      "snapshot_tokens": 4458
+    }
+  ],
+  "failures": [
+    {
+      "mode": "async",
+      "run_id": "task_005",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/305ac316-eef6-4446-960a-92d80d542f82_attempt-1_format-retry-0-task_018/compaction_events.jsonl",
+      "line": 6,
+      "status": "failure_paired_unique_pending",
+      "snapshot_version": "6",
+      "error": "SLM did not return valid JSON: Invalid control character at: line 17 column 153 (char 1076)"
+    },
+    {
+      "mode": "async",
+      "run_id": "task_011",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/4fc2f1ae-8625-45b5-ab34-ad4433bc21f8_attempt-1_format-retry-0-task_007/compaction_events.jsonl",
+      "line": 12,
+      "status": "failure_paired_unique_pending",
+      "snapshot_version": "13",
+      "error": "SLM structured summary truncated; refusing to commit"
+    },
+    {
+      "mode": "async",
+      "run_id": "task_001",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/async/20261126-213441/async_slm/7b5377b0-3f38-4103-8ad2-90fe89864c04_attempt-1_format-retry-0-task_016/compaction_events.jsonl",
+      "line": 2,
+      "status": "failure_paired_unique_pending",
+      "snapshot_version": "1",
+      "error": "SLM structured summary truncated; refusing to commit"
+    },
+    {
+      "mode": "sync",
+      "run_id": "task_002",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/sync/20261126-192422/async_slm/4fc2f1ae-8625-45b5-ab34-ad4433bc21f8_attempt-1_format-retry-0-task_030/compaction_events.jsonl",
+      "line": 12,
+      "status": "failure_paired_unique_pending",
+      "snapshot_version": "11",
+      "error": "SLM structured summary truncated; refusing to commit"
+    },
+    {
+      "mode": "sync",
+      "run_id": "task_002",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/sync/20261126-192422/async_slm/4fc2f1ae-8625-45b5-ab34-ad4433bc21f8_attempt-1_format-retry-0-task_030/compaction_events.jsonl",
+      "line": 20,
+      "status": "failure_paired_unique_pending",
+      "snapshot_version": "18",
+      "error": "SLM structured summary truncated; refusing to commit"
+    },
+    {
+      "mode": "sync",
+      "run_id": "task_026",
+      "file": "<RESEARCH_ROOT>/context_traces/final-eval-budget10/sync/20261126-192422/async_slm/72c06643-a2fa-4186-aa5c-9ec33ae9b445_attempt-1_format-retry-0-task_019/compaction_events.jsonl",
+      "line": 2,
+      "status": "failure_paired_unique_pending",
+      "snapshot_version": "1",
+      "error": "SLM structured summary truncated; refusing to commit"
+    }
+  ],
+  "validation_scalar_distributions": {
+    "async:accepted_tool_quotes": {
+      "1": 37,
+      "0": 6,
+      "2": 3
+    },
+    "async:rejected_tool_quotes": {
+      "0": 34,
+      "3": 5,
+      "4": 1,
+      "2": 3,
+      "1": 3
+    },
+    "async:recorded_error_excerpts": {
+      "0": 36,
+      "2": 4,
+      "1": 5,
+      "4": 1
+    },
+    "async:unverified_claims": {
+      "3": 29,
+      "4": 2,
+      "0": 1,
+      "2": 12,
+      "1": 2
+    },
+    "async:remaining_actions": {
+      "1": 26,
+      "2": 13,
+      "3": 7
+    },
+    "async:new_zip_codes_rejected": {
+      "0": 46
+    },
+    "async:policy": {
+      "'verbatim-tool-observations_unverified-claims_fail-closed'": 46
+    },
+    "sync:accepted_tool_quotes": {
+      "1": 61,
+      "2": 3,
+      "0": 5
+    },
+    "sync:rejected_tool_quotes": {
+      "0": 59,
+      "2": 7,
+      "1": 1,
+      "3": 2
+    },
+    "sync:recorded_error_excerpts": {
+      "0": 64,
+      "1": 4,
+      "2": 1
+    },
+    "sync:unverified_claims": {
+      "3": 14,
+      "2": 16,
+      "8": 14,
+      "1": 7,
+      "5": 7,
+      "0": 2,
+      "6": 7,
+      "7": 2
+    },
+    "sync:remaining_actions": {
+      "1": 29,
+      "2": 14,
+      "3": 15,
+      "6": 8,
+      "4": 3
+    },
+    "sync:new_zip_codes_rejected": {
+      "0": 69
+    },
+    "sync:policy": {
+      "'verbatim-tool-observations_unverified-claims_fail-closed'": 69
+    }
+  },
+  "skip_reasons": {
+    "async": {
+      "hard_input_limit": 3
+    },
+    "sync": {}
+  },
+  "warnings": [],
+  "by_mode": {
+    "async": {
+      "latency_ms": {
+        "n": 46,
+        "mean": 5192.205,
+        "median": 5113.585,
+        "min": 1783.38,
+        "max": 11769.64,
+        "sum": 238841.44
+      },
+      "merge_wait_ms": {
+        "n": 46,
+        "mean": 2439.862,
+        "median": 1526.005,
+        "min": 5.37,
+        "max": 9826.77,
+        "sum": 112233.67
+      },
+      "context_reduction_pct": {
+        "n": 46,
+        "mean": 24.063,
+        "median": 23.265,
+        "min": 16.175,
+        "max": 35.809,
+        "sum": 1106.898
+      },
+      "overlap_proxy": {
+        "n": 46,
+        "mean": 0.585,
+        "median": 0.59,
+        "min": 0.0,
+        "max": 0.999,
+        "sum": 26.909
+      }
+    },
+    "sync": {
+      "latency_ms": {
+        "n": 69,
+        "mean": 6067.007,
+        "median": 5038.99,
+        "min": 2338.91,
+        "max": 21361.08,
+        "sum": 418623.51
+      },
+      "merge_wait_ms": {
+        "n": 69,
+        "mean": 6072.967,
+        "median": 5044.8,
+        "min": 2344.46,
+        "max": 21366.7,
+        "sum": 419034.69
+      },
+      "context_reduction_pct": {
+        "n": 69,
+        "mean": 32.672,
+        "median": 31.553,
+        "min": 18.963,
+        "max": 50.923,
+        "sum": 2254.334
+      },
+      "overlap_proxy": {
+        "n": 69,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sum": 0.0
+      }
+    }
+  }
+}

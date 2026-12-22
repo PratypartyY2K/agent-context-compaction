@@ -1,0 +1,83 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.uv-cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+*.pem
+*.key
+
+# Datasets and model weights
+data/
+datasets/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.parquet
+
+# Generated outputs
+logs/
+context_traces/
+traces/
+outputs/
+*.log
+*.jsonl
+*.jsonl.bak
+
+# Experimental artifacts
+*.before_*
+*.zip
+.cache/
+wandb/
+
+# Traces
+agent/apps/miroflow-agent/primary_results/
+
+# Local pytest HTML and coverage reports
+/agent/apps/miroflow-agent/report.html
+/agent/apps/miroflow-agent/htmlcov/
+/agent/apps/miroflow-agent/.coverage
+
+# Local research archives and restricted datasets
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.pkl
+*.pickle
+*.parquet
+*.incomplete
+
+# Local benchmark data and execution artifacts
+standardized_data.jsonl
+gaia_provenance.json
+benchmark_results.jsonl
+llm_requests.jsonl
+compaction_events.jsonl
+offline_diagnostics/
+pilot_results/
+remote_logs/
+
+# Local release audit artifacts
+public-release-audit*.txt
+
+# Operating system and editor artifacts
+.DS_Store
+.idea/
+.vscode/
+
+# Private experiment selection inputs
+gaia16_task_ids.json
+overlap_cases.json
+selection_manifest.json

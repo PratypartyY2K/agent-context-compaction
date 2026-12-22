@@ -1,0 +1,40 @@
+{
+  "configuration": {
+    "version": "cse597-robustness-v1",
+    "cases": {
+      "financial_v00": "e1f20b2c5494a8531a4900a6e1b70db6ebcb59f6b830a800003a1c4285dcc982",
+      "financial_v01": "88b64085b0c2571a8f541d4d1e61b03af2fa164536fa0509648f4b7ff9d18283",
+      "financial_v02": "a253b3be1a287acb7664a1e38ce311c2cb2437cdecf52dea4e368b54f23b414a",
+      "financial_v03": "dbc9bed5040f7a0ab0b75dfa4d396866717a969e8c74168b7adc1900d58e4ef7",
+      "financial_v04": "df845a13b1860763234b257b4ecc6ba114bb6e36aacc555446023b7ca9b4c6ea",
+      "scheduling_v00": "c5aa172d25633544557212b14104e117defc491afd969546d36cbc8587bc7d59",
+      "scheduling_v01": "03ced815ef15f83d164f399d936acc5b91b9da301e9d0da3b0defae34f074439",
+      "scheduling_v02": "15c4c3258b1843de4d60b40ea261dc0d66731f02e05563793fda270f821e08c8",
+      "scheduling_v03": "0e79eab380623e9ce6fcffedba1ad6a873b872bd32bc6bbdeb198d5a9f151f98",
+      "scheduling_v04": "e245f574fd4c7d4f82ada277babc32b2892fb163ca494c743a827d5ea161f5d3",
+      "documents_v00": "1cdcbb1cab8345f44745ae00f95fbea3b31577a75e595f06a6149237c04c999f",
+      "documents_v01": "451173b43527ca9f21b7c3027f96650c31a1348623e62065e6ce1553b81fd6a6",
+      "documents_v02": "a0213456483259b6c8eb81b09db6084103ecd75f29c542c2fee3ddd5ace10c26",
+      "documents_v03": "f76598fa9d030de0e867eaca1cdb6a2302b72cfc2ae9e2f79d73fee228c03571",
+      "documents_v04": "e5c0f9fe5982ef76ddf5b08e94c1a0f3d59784240da3a39b5c47ce6e1f062bd2"
+    },
+    "main_max_tokens": 1024,
+    "slm_summary_max_tokens": 768,
+    "trigger_tokens": 1,
+    "min_saving": 100,
+    "hard_limit": 7800,
+    "output_reserve": 2048,
+    "model": "mirothinker-8b",
+    "slm_model": "local-slm-1.5b",
+    "source_sha256": "e936385621a248da875c2b2765f1c8e7eec7f5ae584476590768e2d95369c69f",
+    "baseline_ref": "cse597-final-submission",
+    "arms": [
+      "off",
+      "legacy_sync",
+      "revised_sync",
+      "revised_async"
+    ]
+  },
+  "created_utc": "2026-12-08T03:21:41.130345+00:00",
+  "note": "Separate robustness study; not frozen primary data"
+}

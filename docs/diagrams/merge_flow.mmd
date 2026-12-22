@@ -1,0 +1,31 @@
+flowchart TD
+    A["Compaction checkpoint"] --> B{"mode?"}
+    B -->|off| N["No SLM compaction"]
+    B -->|native| I["Existing MiroFlow history / budget policy"]
+    B -->|sync| S{"estimated tokens >= threshold?"}
+    B -->|async| Y{"eligible and no pending compaction?"}
+
+    S -->|No| N
+    S -->|Yes| Z["Summarize snapshot and wait for SLM"]
+    Z --> Z1{"Valid summary, sufficient savings, and within limit?"}
+    Z1 -->|No| KEEP["Keep original context"]
+    Z1 -->|Yes| S_COMMIT["New history = original task + summary"]
+
+    Y -->|No| N
+    Y -->|Yes| LAUNCH["Snapshot history and launch SLM task"]
+    LAUNCH --> TURN["Main model executes one extra full-context turn"]
+    TURN --> PREFIX{"Snapshot prefix unchanged and delta nonempty?"}
+    PREFIX -->|No| KEEP
+    PREFIX -->|Yes| WAIT["Await pending summary at checkpoint"]
+    WAIT --> TEST{"Valid summary and enough token savings?"}
+    TEST -->|No| KEEP
+    TEST -->|Yes| LIMIT{"Async hard-limit safeguard passes?"}
+    LIMIT -->|No| KEEP
+    LIMIT -->|Yes| A_COMMIT["New history = original task + summary + delta"]
+
+    S_COMMIT --> NEXT["Continue agent with new context"]
+    A_COMMIT --> NEXT
+    KEEP --> NEXT
+
+    classDef focus fill:#e8f2ff,stroke:#3767ab,stroke-width:2px,color:#173963
+    class S_COMMIT,A_COMMIT focus

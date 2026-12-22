@@ -1,0 +1,9 @@
+main_agent:
+  tools:
+    - task_planner
+  max_turns: 6
+
+sub_agents: {}
+
+keep_tool_result: 5
+context_compress_limit: 0

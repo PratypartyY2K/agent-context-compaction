@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "Context Compaction for Tool-Using LLM Agents"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Pratyush
+  - name: "Pranav AM"
+abstract: >
+  A research implementation and evaluation of synchronous
+  and asynchronous context compaction for long-horizon,
+  tool-using language model agents, including structured
+  evidence preservation and prefix-cache integration.
+keywords:
+  - large language models
+  - context compaction
+  - asynchronous inference
+  - agentic AI
+  - evidence preservation
+  - prefix caching
+license: Apache-2.0

@@ -1,0 +1,430 @@
+{
+  "description": "Synthetic SLM-only exact-string retention proxy; NOT production compactor",
+  "cases": 20,
+  "facts": 100,
+  "facts_preserved": 100,
+  "fact_retention_rate": 1.0,
+  "complete_cases": 20,
+  "results": [
+    {
+      "case": 1,
+      "expected": [
+        "CASE-206463",
+        "2025-03-09",
+        "537",
+        "GATE-33",
+        "SMP-9794"
+      ],
+      "preserved": {
+        "CASE-206463": true,
+        "2025-03-09": true,
+        "537": true,
+        "GATE-33": true,
+        "SMP-9794": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2395.93,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-9794:**\n- **Sample Name:** SMP-9794\n- **Shipment ID:** CASE-206463\n- **Intake Date:** 2025-03-09\n- **Units Received:** 537\n- **Storage Gate:** GATE-33"
+    },
+    {
+      "case": 2,
+      "expected": [
+        "CASE-513052",
+        "2025-05-20",
+        "378",
+        "GATE-72",
+        "SMP-8692"
+      ],
+      "preserved": {
+        "CASE-513052": true,
+        "2025-05-20": true,
+        "378": true,
+        "GATE-72": true,
+        "SMP-8692": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2362.49,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-8692:**\n- **Sample Name:** SMP-8692\n- **Shipment ID:** CASE-513052\n- **Intake Date:** 2025-05-20\n- **Units Received:** 378\n- **Storage Gate:** GATE-72"
+    },
+    {
+      "case": 3,
+      "expected": [
+        "CASE-734778",
+        "2025-07-15",
+        "660",
+        "GATE-52",
+        "SMP-9304"
+      ],
+      "preserved": {
+        "CASE-734778": true,
+        "2025-07-15": true,
+        "660": true,
+        "GATE-52": true,
+        "SMP-9304": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2372.3,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-9304:**\n- **Sample Name:** SMP-9304\n- **Shipment ID:** CASE-734778\n- **Intake Date:** 2025-07-15\n- **Units Received:** 660\n- **Storage Gate:** GATE-52"
+    },
+    {
+      "case": 4,
+      "expected": [
+        "CASE-611538",
+        "2025-01-18",
+        "797",
+        "GATE-61",
+        "SMP-5390"
+      ],
+      "preserved": {
+        "CASE-611538": true,
+        "2025-01-18": true,
+        "797": true,
+        "GATE-61": true,
+        "SMP-5390": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2919.15,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-5390:**\n- **Sample Name:** SMP-5390\n- **Shipment ID:** CASE-611538\n- **Intake Date:** 2025-01-18\n- **Units Received:** 797\n- **Storage Gate:** GATE-61\n- **Additional Information:** The intake occurred on a weekday with inspection logs available in the archive."
+    },
+    {
+      "case": 5,
+      "expected": [
+        "CASE-986203",
+        "2025-10-21",
+        "868",
+        "GATE-24",
+        "SMP-2827"
+      ],
+      "preserved": {
+        "CASE-986203": true,
+        "2025-10-21": true,
+        "868": true,
+        "GATE-24": true,
+        "SMP-2827": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2779.94,
+      "summary": "**Summary of Lab Intake Facts for SMP-2827:**\n- **Sample Name:** SMP-2827\n- **Shipment ID:** CASE-986203\n- **Intake Date:** 2025-10-21\n- **Units Received:** 868\n- **Storage Gate Used:** GATE-24\n\nThe intake details were recorded on that day at the specified storage location."
+    },
+    {
+      "case": 6,
+      "expected": [
+        "CASE-874057",
+        "2025-10-01",
+        "696",
+        "GATE-42",
+        "SMP-5344"
+      ],
+      "preserved": {
+        "CASE-874057": true,
+        "2025-10-01": true,
+        "696": true,
+        "GATE-42": true,
+        "SMP-5344": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2362.69,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-5344:**\n- **Sample Name:** SMP-5344\n- **Shipment ID:** CASE-874057\n- **Intake Date:** 2025-10-01\n- **Units Received:** 696\n- **Storage Gate:** GATE-42"
+    },
+    {
+      "case": 7,
+      "expected": [
+        "CASE-572951",
+        "2025-09-13",
+        "187",
+        "GATE-78",
+        "SMP-3495"
+      ],
+      "preserved": {
+        "CASE-572951": true,
+        "2025-09-13": true,
+        "187": true,
+        "GATE-78": true,
+        "SMP-3495": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2362.1,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-3495:**\n- **Sample Name:** SMP-3495\n- **Shipment ID:** CASE-572951\n- **Intake Date:** 2025-09-13\n- **Units Received:** 187\n- **Storage Gate:** GATE-78"
+    },
+    {
+      "case": 8,
+      "expected": [
+        "CASE-570114",
+        "2025-02-04",
+        "495",
+        "GATE-23",
+        "SMP-6723"
+      ],
+      "preserved": {
+        "CASE-570114": true,
+        "2025-02-04": true,
+        "495": true,
+        "GATE-23": true,
+        "SMP-6723": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2354.88,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-6723:**\n- **Sample Name:** SMP-6723\n- **Shipment ID:** CASE-570114\n- **Intake Date:** 2025-02-04\n- **Units Received:** 495\n- **Storage Gate:** GATE-23"
+    },
+    {
+      "case": 9,
+      "expected": [
+        "CASE-815155",
+        "2025-05-01",
+        "583",
+        "GATE-26",
+        "SMP-9155"
+      ],
+      "preserved": {
+        "CASE-815155": true,
+        "2025-05-01": true,
+        "583": true,
+        "GATE-26": true,
+        "SMP-9155": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2346.66,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-9155:**\n- **Sample Name:** SMP-9155\n- **Shipment ID:** CASE-815155\n- **Intake Date:** 2025-05-01\n- **Units Received:** 583\n- **Storage Gate:** GATE-26"
+    },
+    {
+      "case": 10,
+      "expected": [
+        "CASE-171746",
+        "2025-07-17",
+        "399",
+        "GATE-72",
+        "SMP-6039"
+      ],
+      "preserved": {
+        "CASE-171746": true,
+        "2025-07-17": true,
+        "399": true,
+        "GATE-72": true,
+        "SMP-6039": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2354.66,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-6039:**\n- **Sample Name:** SMP-6039\n- **Shipment ID:** CASE-171746\n- **Intake Date:** 2025-07-17\n- **Units Received:** 399\n- **Storage Gate:** GATE-72"
+    },
+    {
+      "case": 11,
+      "expected": [
+        "CASE-471696",
+        "2025-01-16",
+        "926",
+        "GATE-67",
+        "SMP-1516"
+      ],
+      "preserved": {
+        "CASE-471696": true,
+        "2025-01-16": true,
+        "926": true,
+        "GATE-67": true,
+        "SMP-1516": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2354.27,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-1516:**\n- **Sample Name:** SMP-1516\n- **Shipment ID:** CASE-471696\n- **Intake Date:** 2025-01-16\n- **Units Received:** 926\n- **Storage Gate:** GATE-67"
+    },
+    {
+      "case": 12,
+      "expected": [
+        "CASE-504998",
+        "2025-10-10",
+        "915",
+        "GATE-52",
+        "SMP-3143"
+      ],
+      "preserved": {
+        "CASE-504998": true,
+        "2025-10-10": true,
+        "915": true,
+        "GATE-52": true,
+        "SMP-3143": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2344.66,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-3143:**\n- **Sample Name:** SMP-3143\n- **Shipment ID:** CASE-504998\n- **Intake Date:** 2025-10-10\n- **Units Received:** 915\n- **Storage Gate:** GATE-52"
+    },
+    {
+      "case": 13,
+      "expected": [
+        "CASE-198977",
+        "2025-05-10",
+        "466",
+        "GATE-80",
+        "SMP-8373"
+      ],
+      "preserved": {
+        "CASE-198977": true,
+        "2025-05-10": true,
+        "466": true,
+        "GATE-80": true,
+        "SMP-8373": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2899.18,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-8373:**\n- **Sample Name:** SMP-8373\n- **Shipment ID:** CASE-198977\n- **Intake Date:** 2025-05-10\n- **Units Received:** 466\n- **Storage Gate:** GATE-80\n- **Additional Information:** The intake occurred on a weekday with inspection logs available in the archive."
+    },
+    {
+      "case": 14,
+      "expected": [
+        "CASE-139387",
+        "2025-06-10",
+        "905",
+        "GATE-71",
+        "SMP-5361"
+      ],
+      "preserved": {
+        "CASE-139387": true,
+        "2025-06-10": true,
+        "905": true,
+        "GATE-71": true,
+        "SMP-5361": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2346.46,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-5361:**\n- **Sample Name:** SMP-5361\n- **Shipment ID:** CASE-139387\n- **Intake Date:** 2025-06-10\n- **Units Received:** 905\n- **Storage Gate:** GATE-71"
+    },
+    {
+      "case": 15,
+      "expected": [
+        "CASE-387180",
+        "2025-07-27",
+        "413",
+        "GATE-85",
+        "SMP-6488"
+      ],
+      "preserved": {
+        "CASE-387180": true,
+        "2025-07-27": true,
+        "413": true,
+        "GATE-85": true,
+        "SMP-6488": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 3262.42,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-6488:**\n- **Sample Name:** SMP-6488\n- **Shipment ID:** CASE-387180\n- **Intake Date:** 2025-07-27\n- **Units Received:** 413\n- **Storage Gate:** GATE-85\n\nThe intake occurred on July 27, 2025, with 413 units being received at storage gate GATE-85."
+    },
+    {
+      "case": 16,
+      "expected": [
+        "CASE-280837",
+        "2025-10-14",
+        "216",
+        "GATE-77",
+        "SMP-3977"
+      ],
+      "preserved": {
+        "CASE-280837": true,
+        "2025-10-14": true,
+        "216": true,
+        "GATE-77": true,
+        "SMP-3977": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2356.63,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-3977:**\n- **Sample Name:** SMP-3977\n- **Shipment ID:** CASE-280837\n- **Intake Date:** 2025-10-14\n- **Units Received:** 216\n- **Storage Gate:** GATE-77"
+    },
+    {
+      "case": 17,
+      "expected": [
+        "CASE-410658",
+        "2025-06-08",
+        "611",
+        "GATE-68",
+        "SMP-7709"
+      ],
+      "preserved": {
+        "CASE-410658": true,
+        "2025-06-08": true,
+        "611": true,
+        "GATE-68": true,
+        "SMP-7709": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2390.04,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-7709:**\n- **Sample Name:** SMP-7709\n- **Shipment ID:** CASE-410658\n- **Intake Date:** 2025-06-08\n- **Units Received:** 611\n- **Storage Gate:** GATE-68"
+    },
+    {
+      "case": 18,
+      "expected": [
+        "CASE-359820",
+        "2025-07-26",
+        "699",
+        "GATE-51",
+        "SMP-9498"
+      ],
+      "preserved": {
+        "CASE-359820": true,
+        "2025-07-26": true,
+        "699": true,
+        "GATE-51": true,
+        "SMP-9498": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2774.38,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-9498:**\n- **Sample Name:** SMP-9498\n- **Shipment ID:** CASE-359820\n- **Intake Date:** 2025-07-26\n- **Units Received:** 699\n- **Storage Gate:** GATE-51\n\nThe intake details were recorded on that day at the specified storage location."
+    },
+    {
+      "case": 19,
+      "expected": [
+        "CASE-432704",
+        "2025-07-04",
+        "352",
+        "GATE-50",
+        "SMP-8577"
+      ],
+      "preserved": {
+        "CASE-432704": true,
+        "2025-07-04": true,
+        "352": true,
+        "GATE-50": true,
+        "SMP-8577": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 3091.9,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-8577:**\n- **Sample Name:** SMP-8577\n- **Shipment ID:** CASE-432704\n- **Intake Date:** 2025-07-04\n- **Units Received:** 352\n- **Storage Gate:** GATE-50\n- **Facility Type:** Not specified in provided data\n- **Inspection Logs:** Available but not referenced in this context"
+    },
+    {
+      "case": 20,
+      "expected": [
+        "CASE-913879",
+        "2025-11-15",
+        "527",
+        "GATE-43",
+        "SMP-1352"
+      ],
+      "preserved": {
+        "CASE-913879": true,
+        "2025-11-15": true,
+        "527": true,
+        "GATE-43": true,
+        "SMP-1352": true
+      },
+      "all_preserved": true,
+      "finish_reason": "stop",
+      "latency_ms": 2388.92,
+      "summary": "**Summary of Lab Intake Facts for Sample SMP-1352:**\n- **Sample Name:** SMP-1352\n- **Shipment ID:** CASE-913879\n- **Intake Date:** 2025-11-15\n- **Units Received:** 527\n- **Storage Gate:** GATE-43"
+    }
+  ]
+}

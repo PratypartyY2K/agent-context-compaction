@@ -1,0 +1,7 @@
+mode,wall_ms,main_latency_ms,slm_latency_ms,main_to_slm_checkpoint_wait_ms,agent_compaction_block_ms,http_request_overlap_ms,main_prompt_tokens,slm_prompt_tokens,main_completion_tokens,slm_completion_tokens,main_finish_reason,slm_finish_reason,trial
+sync,10603.78,7452.37,3150.87,0.0,3150.87,0.0,4140,4143,128,77,length,stop,1
+async,9249.17,9248.43,4862.5,0.0,0.0,4862.29,4140,4143,128,77,length,stop,1
+async,9274.29,9273.72,4721.26,0.0,0.0,4721.11,4140,4143,128,77,length,stop,2
+sync,10513.88,7370.23,3142.99,0.0,3142.99,0.0,4140,4143,128,77,length,stop,2
+sync,10519.01,7370.33,3148.03,0.0,3148.03,0.0,4140,4143,128,77,length,stop,3
+async,9367.48,9366.99,4857.4,0.0,0.0,4857.25,4140,4143,128,77,length,stop,3

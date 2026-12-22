@@ -1,0 +1,43 @@
+flowchart LR
+    subgraph ENTRY["Entrypoint and configuration"]
+        RUN["GAIA runner / MiroFlow entrypoint"]
+        CFG["src/config/settings.py<br/>agent, MCP tools, endpoints"]
+    end
+
+    subgraph AGENT["agent/apps/miroflow-agent"]
+        ORCH["src/core/orchestrator.py<br/>main agent loop"]
+        ANSWER["src/core/answer_generator.py<br/>final response"]
+        TOOL_EXEC["src/core/tool_executor.py<br/>tool dispatch"]
+        TOOL_BOUND["src/core/tool_result_processor.py<br/>bounded tool results"]
+        CLIENT["src/llm/providers/openai_client.py<br/>main-model client"]
+        COMP["src/core/context_compactor.py<br/>threshold, snapshot, SLM, merge"]
+    end
+
+    subgraph SERVICES["Local services on one RTX A4500"]
+        MAIN["MiroThinker-v1.0-8B<br/>OpenAI-compatible :61002"]
+        SLM["Qwen2.5-1.5B<br/>OpenAI-compatible :61003"]
+        TOOLS["MCP tools<br/>Google Search / reader / configured tools"]
+    end
+
+    subgraph OUTPUTS["Evaluation artifacts"]
+        EVENTS["JSONL events and task traces"]
+        ANALYSIS["Lifecycle, timing,<br/>fact-retention, GPU analysis"]
+    end
+
+    RUN --> ORCH
+    CFG --> ORCH
+    ORCH -->|model request| CLIENT --> MAIN
+    MAIN -->|assistant output| CLIENT --> ORCH
+    ORCH -->|tool call| TOOL_EXEC --> TOOLS
+    TOOLS -->|tool result| TOOL_BOUND --> ORCH
+    ORCH -->|eligible history snapshot| COMP
+    COMP -->|summarization request| SLM
+    SLM -->|structured summary| COMP
+    COMP -->|sync replacement or async merge| ORCH
+    ORCH --> ANSWER
+    ORCH --> EVENTS
+    COMP --> EVENTS
+    EVENTS --> ANALYSIS
+
+    classDef focal fill:#e8f2ff,stroke:#3767ab,stroke-width:2px,color:#173963
+    class ORCH,COMP focal

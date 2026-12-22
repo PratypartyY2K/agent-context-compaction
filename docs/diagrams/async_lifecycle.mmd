@@ -1,0 +1,34 @@
+sequenceDiagram
+    autonumber
+    participant O as Orchestrator
+    participant C as Context Compactor
+    participant S as SLM Server
+    participant M as Main LLM
+    participant T as MCP Tools
+
+    Note over O,C: Token threshold reached
+    O->>C: Launch compaction with current history
+    C->>C: Save history snapshot and boundary
+    C->>S: Start asynchronous summary request
+    Note over O,S: SLM request is pending while the agent continues
+    O->>M: Run one extra turn with original history
+    M-->>O: Agent response
+    opt Tool calls requested
+        O->>T: Execute tool calls
+        T-->>O: Return bounded tool results
+    end
+    O->>C: Commit after extra turn
+    C->>C: Check snapshot prefix and collect new messages
+    alt Snapshot changed or no new messages
+        C-->>O: Preserve original history
+    else Snapshot valid with new messages
+        C->>C: Await pending summary task if needed
+        S-->>C: Return summary result
+        alt Summary valid and token checks pass
+            C->>C: Combine original task and summary and new messages
+            C-->>O: Return compacted working history
+        else Failed summary or rejected candidate
+            C-->>O: Preserve original history
+        end
+    end
+    Note over O,C: Shutdown may discard an uncommitted pending summary
